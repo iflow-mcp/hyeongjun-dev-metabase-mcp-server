@@ -1,8 +1,7 @@
 {
-  "name": "metabase-mcp-server",
+  "name": "@iflow-mcp/hyeongjun-dev-metabase-mcp-server",
   "version": "0.1.0",
   "description": "A Model Context Protocol server for Metabase integration",
-  "private": true,
   "type": "module",
   "author": {
     "name": "Hyeongjun Yu",
